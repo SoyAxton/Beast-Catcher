@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#142d35"><title>Beast Catcher</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header><div><div class="logo">BEAST <span>CATCHER</span></div><small>Una aventura pixel art de captura y exploración</small></div><div class="headbuttons"><button id="music">♫ Música OFF</button><button id="save">Guardar</button></div></header>
+<div class="layout">
+<section class="stage">
+<canvas id="world" width="640" height="400"></canvas>
+<div id="toast" class="toast hidden"></div>
+<div id="battle" class="overlay hidden">
+ <div class="battlefield"><div class="enemy" id="enemySprite"></div><div class="bcard enemycard" id="enemyInfo"></div><div class="ally" id="allySprite"></div><div class="bcard allycard" id="allyInfo"></div></div>
+ <div class="battlebar"><div id="battleText">¡Una bestia salvaje apareció!</div><div class="battlebuttons"><button id="move1">Ataque</button><button id="capture">Capturar</button><button id="switch">Cambiar</button><button id="escape">Huir</button></div></div>
+</div>
+<div id="modal" class="overlay hidden"><div class="panel"><button class="close" id="closeModal">✕</button><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
+</section>
+<aside>
+<div class="stats"><div><small>ENTRENADOR</small><b id="trainer">Nova</b></div><div><small>REGIÓN</small><b id="region">Pradera Alba</b></div><div><small>MONEDAS</small><b id="coins">120</b></div><div><small>ORbes</small><b id="orbs">8</b></div></div>
+<div class="quick">
+<button data-panel="team">🐾 Equipo</button><button data-panel="dex">📖 Bestiario</button><button data-panel="bag">🎒 Mochila</button><button data-panel="map">🗺️ Regiones</button><button data-panel="badges">🏅 Medallas</button><button data-panel="help">❔ Ayuda</button>
+</div>
+<div class="teammini"><h3>Tu equipo</h3><div id="teamMini"></div></div>
+<div class="hint"><b>Controles</b><p>PC: WASD o flechas. Espacio: interactuar.</p><p>Móvil: cruceta táctil. Explora la hierba alta para encontrar bestias.</p></div>
+</aside>
+</div>
+<div class="touch"><button data-move="up">▲</button><div><button data-move="left">◀</button><button data-move="down">▼</button><button data-move="right">▶</button></div><button id="interact">A</button></div>
+<footer>BEAST CATCHER · Prototipo ampliado · Guardado local</footer>
+</main><script src="game.js"></script>
+</body></html>
